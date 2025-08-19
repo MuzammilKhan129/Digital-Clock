@@ -10,7 +10,7 @@ function digitalClock(){
     let am_pm ="AM";
 
     if (hours >= 12){
-        am_pm = "PM";
+        am_pm = "PM"; 
         if (hours > 12){
             hours -= 12;
         }
