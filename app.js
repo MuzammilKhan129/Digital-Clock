@@ -35,14 +35,4 @@ function digitalClock(){
     setTimeout(digitalClock, 1000);
 }
 
-
-
-
-
-
-
-
-
-
-
 digitalClock();
