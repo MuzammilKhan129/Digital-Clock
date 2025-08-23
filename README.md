@@ -22,3 +22,24 @@ The clock updates every second automatically.
 - **HTML5** – Markup structure  
 - **CSS3** – Styling the clock  
 - **JavaScript (ES6)** – Time calculation and dynamic updates
+
+---
+
+## ⚡ How It Works
+1. `new Date()` is used to get the current time.  
+2. Hours are converted to **12-hour format** and AM/PM is added.  
+3. Leading zeros are added for single-digit hours, minutes, and seconds.  
+4. The time string is updated inside `.clock` every second using `setTimeout`.  
+
+---
+
+## 🙌 Learning Goals
+- Practice working with **JavaScript Date object**.  
+- Implement **DOM manipulation** (`document.querySelector`).  
+- Understand **timers** with `setTimeout` for continuous updates.  
+
+---
+
+## 📌 Author
+👨‍💻 **Muzammil Ijaz**  
+📎 [My GitHub Profile](https://github.com/MuzammilKhan129)
